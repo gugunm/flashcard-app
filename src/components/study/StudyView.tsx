@@ -16,7 +16,7 @@ export default function StudyView({ cards, onRate, onComplete }: StudyViewProps)
   const [currentIndex, setCurrentIndex] = useState(0)
   const [flipped, setFlipped] = useState(false)
   const [rated, setRated] = useState(false)
-  const singleCardFlipHook = useFlashcard({ manualFlip: true })
+  const singleCardFlipHook = useFlashcard({})
 
   const deck = cards.map((card) => ({
     id: card.id,
@@ -75,7 +75,6 @@ export default function StudyView({ cards, onRate, onComplete }: StudyViewProps)
             front={deck[0].front}
             back={deck[0].back}
             flipHook={singleCardFlipHook}
-            manualFlip
             style={{ width: '100%', maxWidth: '100%' }}
           />
         ) : (

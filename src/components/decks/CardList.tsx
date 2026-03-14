@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import type { Card } from '../../lib/types'
 import Button from '../ui/Button'
+import SpeakButton from '../ui/SpeakButton'
 import CardEditor from './CardEditor'
 
 interface CardListProps {
@@ -53,6 +54,7 @@ export default function CardList({ cards, onUpdate, onDelete, onUploadImage, onD
                   <div className="flex items-center gap-2 mb-1">
                     <span className="text-xs text-gray-400 font-mono">#{index + 1}</span>
                     <span className="font-medium text-gray-900">{card.front_text}</span>
+                    <SpeakButton text={card.front_text} />
                     {card.front_subtext && (
                       <span className="text-xs text-gray-400">({card.front_subtext})</span>
                     )}

@@ -74,7 +74,7 @@ export default defineConfig([
 
 # Future Enhancements (v2)
 
-- Audio pronunciation (Web Speech API)
+- Audio pronunciation (Web Speech API) done
 - Image support (Supabase Storage) done
 - Deck import/export (CSV, Anki format)
 - AI card generation from text passages

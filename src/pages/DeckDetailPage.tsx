@@ -8,6 +8,7 @@ import Badge from '../components/ui/Badge'
 import Button from '../components/ui/Button'
 import Modal from '../components/ui/Modal'
 import LoadingSpinner from '../components/ui/LoadingSpinner'
+import SpeakButton from '../components/ui/SpeakButton'
 
 export default function DeckDetailPage() {
   const { deckId } = useParams()
@@ -66,7 +67,10 @@ export default function DeckDetailPage() {
                   {card.front_image_url && (
                     <img src={card.front_image_url} alt="" className="w-8 h-8 rounded object-cover shrink-0" />
                   )}
-                  <span className="font-medium text-gray-900 flex-1">{card.front_text}</span>
+                  <span className="font-medium text-gray-900 flex-1 flex items-center gap-1">
+                    {card.front_text}
+                    <SpeakButton text={card.front_text} />
+                  </span>
                   <span className="text-sm text-gray-500 flex-1">{card.back_text}</span>
                 </div>
               ))}
